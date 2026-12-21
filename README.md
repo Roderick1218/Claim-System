@@ -2,7 +2,7 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-<img src="public/images/logo.png" alt="Wai Hong Brothers" width="320">
+<img src="public/images/logo.png" alt="Logo" width="320">
 
 # ClaimFlow
 
